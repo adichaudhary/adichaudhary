@@ -47,7 +47,7 @@ Cross-chain NFC tap-to-pay USDC system with instant settlement across Solana, Et
 Open-source conformance suite for x402, the protocol AI agents use to pay for API access with stablecoins. 27 tests for servers, facilitators, and clients, run in CI on a local chain with real token transfers. The official TypeScript, Python, and Go SDKs pass all of them. The spec gaps it found are raised with the x402 Foundation in [x402#4145](https://github.com/x402-foundation/x402/issues/4145).<br>
 `TypeScript` `viem` `Anvil` `EIP-3009` `Python` `Go` `GitHub Actions`
 
-**MiniTensor** *(in progress)*<br>
+**[MiniTensor](https://github.com/adichaudhary/minitensor)** *(in progress)*<br>
 A from-scratch tensor library in C++ to learn how frameworks like PyTorch work under the hood.
 
 ---
