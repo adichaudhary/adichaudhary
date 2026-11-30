@@ -43,8 +43,9 @@ Binary deepfake detection classifier built by fine-tuning EfficientNet-B4 on ide
 Cross-chain NFC tap-to-pay USDC system with instant settlement across Solana, Ethereum, and Base. Includes Android HCE NDEF, Solana transaction builders, CCTP rebalancing, and a merchant analytics dashboard.<br>
 `TypeScript` `Kotlin` `Rust` `React` `Solana Web3.js` `Anchor` `Circle API`
 
-**x402 Interoperability & Conformance Lab** *(Boiler Blockchain)*<br>
-PM for an open-source conformance suite for x402, the protocol AI agents use to pay for API access with stablecoins. Leading a 5-person team.
+**[x402 Conformance Lab](https://github.com/adichaudhary/x402-conformance-lab)** *(Boiler Blockchain, PM of a 5-person team)* | [Results](https://github.com/adichaudhary/x402-conformance-lab/blob/main/docs/RESULTS.md)<br>
+Open-source conformance suite for x402, the protocol AI agents use to pay for API access with stablecoins. 27 tests for servers, facilitators, and clients, run in CI on a local chain with real token transfers. The official TypeScript, Python, and Go SDKs pass all of them. The spec gaps it found are raised with the x402 Foundation in [x402#4145](https://github.com/x402-foundation/x402/issues/4145).<br>
+`TypeScript` `viem` `Anvil` `EIP-3009` `Python` `Go` `GitHub Actions`
 
 **MiniTensor** *(in progress)*<br>
 A from-scratch tensor library in C++ to learn how frameworks like PyTorch work under the hood.
